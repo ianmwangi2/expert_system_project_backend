@@ -12,7 +12,7 @@ severity_weights = {"mild": 0.5, "moderate": 1, "severe": 1.5}
 
 @app.route("/")
 def home():
-    return {"message": "Medical Expert System API is running"}
+    return {"message": "Medical Expert System API is running!!!!"}
 
 
 @app.route("/diagnose", methods=["POST"])
